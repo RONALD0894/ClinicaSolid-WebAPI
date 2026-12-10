@@ -1,0 +1,6 @@
+@ClinicaSolid_WebAPI_HostAddress = http://localhost:5128
+
+GET {{ClinicaSolid_WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
