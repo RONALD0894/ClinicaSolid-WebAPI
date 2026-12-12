@@ -1,9 +1,11 @@
 ﻿using ClinicaSolid_WebAPI.Core.Dtos;
 using ClinicaSolid_WebAPI.Core.Interfaces;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ClinicaSolid_WebAPI.Api
 {
+    [Authorize]
     [ApiController]
     [Route("api/[controller]")]
     // SOLID - SRP: el controlador recibe solicitudes HTTP y responde; las reglas pertenecen a CitaService.
