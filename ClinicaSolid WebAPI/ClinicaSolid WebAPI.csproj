@@ -5,6 +5,8 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>ClinicaSolid_WebAPI</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile> <!--//2.Cargar en AddSwaggerGen (Program.cs)-->
+
   </PropertyGroup>
 
   <ItemGroup>

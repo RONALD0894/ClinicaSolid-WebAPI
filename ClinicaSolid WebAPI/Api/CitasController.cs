@@ -14,21 +14,42 @@ namespace ClinicaSolid_WebAPI.Api
     public class CitasController(ICitaService citaService) : ControllerBase
     {
         // GET: api/citas lista todas las citas
+        /// <summary>
+        ///  Obtiene todas las citas
+        /// </summary>
+        /// <response code="200">Devuelve la lista de citas</response>
+        /// <response code="400">Si ocurre un error al procesar la solicitud</response>
         [HttpGet]
+        [ProducesResponseType(typeof(CitaResponseDto),StatusCodes.Status200OK)]
+        [ProducesResponseType(400)] //Bad Request
         public async Task<ActionResult<IEnumerable<CitaResponseDto>>> GetAll()
         {
             var citas = await citaService.ObtenerTodasAsync();
             return Ok(citas);
         }
+        /// <summary>
+        ///  Obtiene una cita por su id
+        /// </summary>
+        /// <response code="200"> Devuelve la cita solicitada</response>
+        /// <response code="404"> Si no se encuentra la cita con el id proporcionado</response>
         // GET: api/citas/{id} obtiene una cita por su id
         [HttpGet("{id:int}")]
+        [ProducesResponseType(200)]
+        [ProducesResponseType(400)]
         public async Task<ActionResult<CitaResponseDto>> GetById(int id)
         {
             var cita = await citaService.ObtenerPorIdAsync(id);
             return cita is null ? NotFound() : Ok(cita);
         }
+        ///<summary>
+        ///  Crea una nueva cita
+        ///  </summary>
+        ///  <response code="201"> Devuelve la cita creada</response>
+        ///  <response code="400"> Si ocurre un error al procesar la solicitud</response>
         // POST: api/citas crea una nueva cita
         [HttpPost]
+        [ProducesResponseType(200)]
+        [ProducesResponseType(400)]
         public async Task<ActionResult<CitaResponseDto>> Create([FromBody] CrearCitaDto dto)
         {
             try
@@ -42,21 +63,42 @@ namespace ClinicaSolid_WebAPI.Api
             }
         }
         // PUT: api/citas/{id} actualiza una cita existente
+        /// <summary>
+        /// Actualiza una cita existente.   
+        /// </summary>
+        /// <response code="200"> Devuelve la cita actualizada</response>
+        /// <response code="404"> Si no se encuentra la cita con el id proporcionado</response>
         [HttpPut("{id:int}")]
+        [ProducesResponseType(200)]
+        [ProducesResponseType(400)]
         public async Task<IActionResult> Update(int id, [FromBody] ActualizarCitaDto dto)
         {
             var actualizada = await citaService.ActualizarAsync(id,dto);
             return  actualizada is null ? NotFound() : Ok(actualizada);
         }
         //Cancelar una cita
+        /// <summary>
+        /// Cancela una cita existente.
+        /// </summary>
+        /// <response code="200"> La cita fue cancelada exitosamente</response>
+        /// <response code="404"> Si no se encuentra la cita con el id proporcionado</response>
         [HttpPatch("{id:int}/cancelar")]
+        [ProducesResponseType(200)]
+        [ProducesResponseType(400)]
         public async Task<IActionResult> Cancel(int id)
         {
             var cancelada = await citaService.CancelarAsync(id);
             return cancelada ? NoContent() : NotFound();
         }
         //Eliminar una cita
+        /// <summary>
+        /// Elimina una cita existente.
+        /// </summary>
+        /// <response code="200"> La cita fue eliminada exitosamente</response>
+        /// <response code="404"> Si no se encuentra la cita con el id proporcionado</response>
         [HttpDelete("{id:int}")]
+        [ProducesResponseType(200)]
+        [ProducesResponseType(400)]
         public async Task<IActionResult> Delete(int id)
         {
             var eliminada = await citaService.EliminarAsync(id);

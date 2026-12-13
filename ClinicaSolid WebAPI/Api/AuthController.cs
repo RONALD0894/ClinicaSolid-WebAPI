@@ -15,9 +15,15 @@ namespace ClinicaSolid_WebAPI.Api
         {
             _usuarioService = usuarioService;
         }
-
         //1.-Registro de usuario
+        /// <summary>
+        ///  Registrar un nuevo usuario
+        /// </summary>
+        /// <response code="200"> Devuelve el usuario registrado</response>
+        /// <response code="400"> Si ocurre un error al procesar la solicitud</response>
         [HttpPost("register")]
+        [ProducesResponseType(200)]
+        [ProducesResponseType(400)]
         public async Task<IActionResult> RegisterUserAsync([FromBody] CrearUsuarioDto usuarioDto)
         {
             var user = await _usuarioService.RegisterUserAsync(usuarioDto);
@@ -29,7 +35,14 @@ namespace ClinicaSolid_WebAPI.Api
             return Ok(user);
         }
         //2.-Login de usuario
+        /// <summary>
+        ///  Login de usuario
+        /// </summary>
+        /// <response code="200"> Devuelve el token de autenticación</response>
+        /// <response code="400"> Si ocurre un error al procesar la solicitud</response>
         [HttpPost("login")]
+        [ProducesResponseType(200)]
+        [ProducesResponseType(400)]
         public async Task<IActionResult> Login([FromBody] LoginDto dto)
         {
             var resultado = await _usuarioService.LoginUserAsync(dto);

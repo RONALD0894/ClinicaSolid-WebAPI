@@ -14,8 +14,12 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 //Configuracion de Swagger con JWT para Swashbuckle
-builder.Services.AddSwaggerGen(c=>
+builder.Services.AddSwaggerGen(c =>
 {
+    var xmlFile = $"{System.Reflection.Assembly.GetExecutingAssembly().GetName().Name}.xml"; //incluir descripciones de los controladores y modelos en Swagger
+    c.IncludeXmlComments(Path.Combine(AppContext.BaseDirectory, xmlFile)); //1. Cargar el archivo XML generado por la documentación de comentarios
+    c.SwaggerDoc("v1", new OpenApiInfo { Title = "ClinicaSolid_WebAPI", Version = "v1", Description = "API para la gestión de citas médicas" });
+    //Definir el esquema de seguridad para JWT en Swagger
     c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
     {
         Description = "Ingresa 'Bearer' [espacio] y luego tu token JWT en el encabezado de autorización usando el esquema Bearer.",
@@ -24,6 +28,7 @@ builder.Services.AddSwaggerGen(c=>
         Type = SecuritySchemeType.ApiKey,
         Scheme = "Bearer"
     });
+    //Aplicar el esquema de seguridad a todas las operaciones de la API
     c.AddSecurityRequirement(new OpenApiSecurityRequirement { 
     {
         new OpenApiSecurityScheme{
