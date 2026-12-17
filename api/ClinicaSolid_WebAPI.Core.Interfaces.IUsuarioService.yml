@@ -1,0 +1,298 @@
+### YamlMime:ManagedReference
+items:
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService
+  commentId: T:ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService
+  id: IUsuarioService
+  parent: ClinicaSolid_WebAPI.Core.Interfaces
+  children:
+  - ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.LoginUserAsync(ClinicaSolid_WebAPI.Core.Dtos.LoginDto)
+  - ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.RegisterUserAsync(ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto)
+  langs:
+  - csharp
+  - vb
+  name: IUsuarioService
+  nameWithType: IUsuarioService
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService
+  type: Interface
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Interfaces/IUsuarioService.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: IUsuarioService
+    path: ClinicaSolid WebAPI/Core/Interfaces/IUsuarioService.cs
+    startLine: 4
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Interfaces
+  syntax:
+    content: public interface IUsuarioService
+    content.vb: Public Interface IUsuarioService
+  derivedClasses:
+  - ClinicaSolid_WebAPI.Core.Services.UsuarioService
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.RegisterUserAsync(ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto)
+  commentId: M:ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.RegisterUserAsync(ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto)
+  id: RegisterUserAsync(ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto)
+  parent: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService
+  langs:
+  - csharp
+  - vb
+  name: RegisterUserAsync(CrearUsuarioDto)
+  nameWithType: IUsuarioService.RegisterUserAsync(CrearUsuarioDto)
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.RegisterUserAsync(ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto)
+  type: Method
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Interfaces/IUsuarioService.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: RegisterUserAsync
+    path: ClinicaSolid WebAPI/Core/Interfaces/IUsuarioService.cs
+    startLine: 6
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Interfaces
+  syntax:
+    content: Task<CrearUsuarioDto> RegisterUserAsync(CrearUsuarioDto dto)
+    parameters:
+    - id: dto
+      type: ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto
+    return:
+      type: System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto}
+    content.vb: Function RegisterUserAsync(dto As CrearUsuarioDto) As Task(Of CrearUsuarioDto)
+  overload: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.RegisterUserAsync*
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.LoginUserAsync(ClinicaSolid_WebAPI.Core.Dtos.LoginDto)
+  commentId: M:ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.LoginUserAsync(ClinicaSolid_WebAPI.Core.Dtos.LoginDto)
+  id: LoginUserAsync(ClinicaSolid_WebAPI.Core.Dtos.LoginDto)
+  parent: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService
+  langs:
+  - csharp
+  - vb
+  name: LoginUserAsync(LoginDto)
+  nameWithType: IUsuarioService.LoginUserAsync(LoginDto)
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.LoginUserAsync(ClinicaSolid_WebAPI.Core.Dtos.LoginDto)
+  type: Method
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Interfaces/IUsuarioService.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: LoginUserAsync
+    path: ClinicaSolid WebAPI/Core/Interfaces/IUsuarioService.cs
+    startLine: 7
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Interfaces
+  syntax:
+    content: Task<LoginResponseDto> LoginUserAsync(LoginDto dto)
+    parameters:
+    - id: dto
+      type: ClinicaSolid_WebAPI.Core.Dtos.LoginDto
+    return:
+      type: System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Dtos.LoginResponseDto}
+    content.vb: Function LoginUserAsync(dto As LoginDto) As Task(Of LoginResponseDto)
+  overload: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.LoginUserAsync*
+references:
+- uid: ClinicaSolid_WebAPI.Core.Interfaces
+  commentId: N:ClinicaSolid_WebAPI.Core.Interfaces
+  name: ClinicaSolid_WebAPI.Core.Interfaces
+  nameWithType: ClinicaSolid_WebAPI.Core.Interfaces
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces
+  spec.csharp:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces
+    name: Interfaces
+  spec.vb:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces
+    name: Interfaces
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.RegisterUserAsync*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.RegisterUserAsync
+  href: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.html#ClinicaSolid_WebAPI_Core_Interfaces_IUsuarioService_RegisterUserAsync_ClinicaSolid_WebAPI_Core_Dtos_CrearUsuarioDto_
+  name: RegisterUserAsync
+  nameWithType: IUsuarioService.RegisterUserAsync
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.RegisterUserAsync
+- uid: ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto
+  commentId: T:ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto
+  parent: ClinicaSolid_WebAPI.Core.Dtos
+  href: ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto.html
+  name: CrearUsuarioDto
+  nameWithType: CrearUsuarioDto
+  fullName: ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto
+- uid: System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto}
+  commentId: T:System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<CrearUsuarioDto>
+  nameWithType: Task<CrearUsuarioDto>
+  fullName: System.Threading.Tasks.Task<ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto>
+  nameWithType.vb: Task(Of CrearUsuarioDto)
+  fullName.vb: System.Threading.Tasks.Task(Of ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto)
+  name.vb: Task(Of CrearUsuarioDto)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto
+    name: CrearUsuarioDto
+    href: ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto
+    name: CrearUsuarioDto
+    href: ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto.html
+  - name: )
+- uid: ClinicaSolid_WebAPI.Core.Dtos
+  commentId: N:ClinicaSolid_WebAPI.Core.Dtos
+  name: ClinicaSolid_WebAPI.Core.Dtos
+  nameWithType: ClinicaSolid_WebAPI.Core.Dtos
+  fullName: ClinicaSolid_WebAPI.Core.Dtos
+  spec.csharp:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Dtos
+    name: Dtos
+  spec.vb:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Dtos
+    name: Dtos
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.LoginUserAsync*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.LoginUserAsync
+  href: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.html#ClinicaSolid_WebAPI_Core_Interfaces_IUsuarioService_LoginUserAsync_ClinicaSolid_WebAPI_Core_Dtos_LoginDto_
+  name: LoginUserAsync
+  nameWithType: IUsuarioService.LoginUserAsync
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.LoginUserAsync
+- uid: ClinicaSolid_WebAPI.Core.Dtos.LoginDto
+  commentId: T:ClinicaSolid_WebAPI.Core.Dtos.LoginDto
+  parent: ClinicaSolid_WebAPI.Core.Dtos
+  href: ClinicaSolid_WebAPI.Core.Dtos.LoginDto.html
+  name: LoginDto
+  nameWithType: LoginDto
+  fullName: ClinicaSolid_WebAPI.Core.Dtos.LoginDto
+- uid: System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Dtos.LoginResponseDto}
+  commentId: T:System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Dtos.LoginResponseDto}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<LoginResponseDto>
+  nameWithType: Task<LoginResponseDto>
+  fullName: System.Threading.Tasks.Task<ClinicaSolid_WebAPI.Core.Dtos.LoginResponseDto>
+  nameWithType.vb: Task(Of LoginResponseDto)
+  fullName.vb: System.Threading.Tasks.Task(Of ClinicaSolid_WebAPI.Core.Dtos.LoginResponseDto)
+  name.vb: Task(Of LoginResponseDto)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.LoginResponseDto
+    name: LoginResponseDto
+    href: ClinicaSolid_WebAPI.Core.Dtos.LoginResponseDto.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.LoginResponseDto
+    name: LoginResponseDto
+    href: ClinicaSolid_WebAPI.Core.Dtos.LoginResponseDto.html
+  - name: )

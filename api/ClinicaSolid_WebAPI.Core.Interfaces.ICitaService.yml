@@ -1,0 +1,528 @@
+### YamlMime:ManagedReference
+items:
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+  commentId: T:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+  id: ICitaService
+  parent: ClinicaSolid_WebAPI.Core.Interfaces
+  children:
+  - ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ActualizarAsync(System.Int32,ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto)
+  - ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.CancelarAsync(System.Int32)
+  - ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.EliminarAsync(System.Int32)
+  - ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.GuardarAsync(ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto)
+  - ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerPorIdAsync(System.Int32)
+  - ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerTodasAsync
+  langs:
+  - csharp
+  - vb
+  name: ICitaService
+  nameWithType: ICitaService
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+  type: Interface
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: ICitaService
+    path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+    startLine: 10
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Interfaces
+  syntax:
+    content: public interface ICitaService
+    content.vb: Public Interface ICitaService
+  derivedClasses:
+  - ClinicaSolid_WebAPI.Core.Services.CitaService
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerTodasAsync
+  commentId: M:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerTodasAsync
+  id: ObtenerTodasAsync
+  parent: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+  langs:
+  - csharp
+  - vb
+  name: ObtenerTodasAsync()
+  nameWithType: ICitaService.ObtenerTodasAsync()
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerTodasAsync()
+  type: Method
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: ObtenerTodasAsync
+    path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+    startLine: 12
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Interfaces
+  syntax:
+    content: Task<IEnumerable<CitaResponseDto>> ObtenerTodasAsync()
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto}}
+    content.vb: Function ObtenerTodasAsync() As Task(Of IEnumerable(Of CitaResponseDto))
+  overload: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerTodasAsync*
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerPorIdAsync(System.Int32)
+  commentId: M:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerPorIdAsync(System.Int32)
+  id: ObtenerPorIdAsync(System.Int32)
+  parent: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+  langs:
+  - csharp
+  - vb
+  name: ObtenerPorIdAsync(int)
+  nameWithType: ICitaService.ObtenerPorIdAsync(int)
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerPorIdAsync(int)
+  type: Method
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: ObtenerPorIdAsync
+    path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+    startLine: 13
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Interfaces
+  syntax:
+    content: Task<CitaResponseDto?> ObtenerPorIdAsync(int id)
+    parameters:
+    - id: id
+      type: System.Int32
+    return:
+      type: System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto}
+    content.vb: Function ObtenerPorIdAsync(id As Integer) As Task(Of CitaResponseDto)
+  overload: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerPorIdAsync*
+  nameWithType.vb: ICitaService.ObtenerPorIdAsync(Integer)
+  fullName.vb: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerPorIdAsync(Integer)
+  name.vb: ObtenerPorIdAsync(Integer)
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.GuardarAsync(ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto)
+  commentId: M:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.GuardarAsync(ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto)
+  id: GuardarAsync(ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto)
+  parent: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+  langs:
+  - csharp
+  - vb
+  name: GuardarAsync(CrearCitaDto)
+  nameWithType: ICitaService.GuardarAsync(CrearCitaDto)
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.GuardarAsync(ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto)
+  type: Method
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: GuardarAsync
+    path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+    startLine: 14
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Interfaces
+  syntax:
+    content: Task<CitaResponseDto> GuardarAsync(CrearCitaDto dto)
+    parameters:
+    - id: dto
+      type: ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto
+    return:
+      type: System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto}
+    content.vb: Function GuardarAsync(dto As CrearCitaDto) As Task(Of CitaResponseDto)
+  overload: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.GuardarAsync*
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ActualizarAsync(System.Int32,ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto)
+  commentId: M:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ActualizarAsync(System.Int32,ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto)
+  id: ActualizarAsync(System.Int32,ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto)
+  parent: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+  langs:
+  - csharp
+  - vb
+  name: ActualizarAsync(int, ActualizarCitaDto)
+  nameWithType: ICitaService.ActualizarAsync(int, ActualizarCitaDto)
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ActualizarAsync(int, ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto)
+  type: Method
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: ActualizarAsync
+    path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+    startLine: 15
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Interfaces
+  syntax:
+    content: Task<CitaResponseDto> ActualizarAsync(int id, ActualizarCitaDto dto)
+    parameters:
+    - id: id
+      type: System.Int32
+    - id: dto
+      type: ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto
+    return:
+      type: System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto}
+    content.vb: Function ActualizarAsync(id As Integer, dto As ActualizarCitaDto) As Task(Of CitaResponseDto)
+  overload: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ActualizarAsync*
+  nameWithType.vb: ICitaService.ActualizarAsync(Integer, ActualizarCitaDto)
+  fullName.vb: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ActualizarAsync(Integer, ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto)
+  name.vb: ActualizarAsync(Integer, ActualizarCitaDto)
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.CancelarAsync(System.Int32)
+  commentId: M:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.CancelarAsync(System.Int32)
+  id: CancelarAsync(System.Int32)
+  parent: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+  langs:
+  - csharp
+  - vb
+  name: CancelarAsync(int)
+  nameWithType: ICitaService.CancelarAsync(int)
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.CancelarAsync(int)
+  type: Method
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: CancelarAsync
+    path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+    startLine: 16
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Interfaces
+  syntax:
+    content: Task<bool> CancelarAsync(int id)
+    parameters:
+    - id: id
+      type: System.Int32
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+    content.vb: Function CancelarAsync(id As Integer) As Task(Of Boolean)
+  overload: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.CancelarAsync*
+  nameWithType.vb: ICitaService.CancelarAsync(Integer)
+  fullName.vb: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.CancelarAsync(Integer)
+  name.vb: CancelarAsync(Integer)
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.EliminarAsync(System.Int32)
+  commentId: M:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.EliminarAsync(System.Int32)
+  id: EliminarAsync(System.Int32)
+  parent: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+  langs:
+  - csharp
+  - vb
+  name: EliminarAsync(int)
+  nameWithType: ICitaService.EliminarAsync(int)
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.EliminarAsync(int)
+  type: Method
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: EliminarAsync
+    path: ClinicaSolid WebAPI/Core/Interfaces/ICitaService.cs
+    startLine: 17
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Interfaces
+  syntax:
+    content: Task<bool> EliminarAsync(int id)
+    parameters:
+    - id: id
+      type: System.Int32
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+    content.vb: Function EliminarAsync(id As Integer) As Task(Of Boolean)
+  overload: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.EliminarAsync*
+  nameWithType.vb: ICitaService.EliminarAsync(Integer)
+  fullName.vb: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.EliminarAsync(Integer)
+  name.vb: EliminarAsync(Integer)
+references:
+- uid: ClinicaSolid_WebAPI.Core.Interfaces
+  commentId: N:ClinicaSolid_WebAPI.Core.Interfaces
+  name: ClinicaSolid_WebAPI.Core.Interfaces
+  nameWithType: ClinicaSolid_WebAPI.Core.Interfaces
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces
+  spec.csharp:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces
+    name: Interfaces
+  spec.vb:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces
+    name: Interfaces
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerTodasAsync*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerTodasAsync
+  href: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.html#ClinicaSolid_WebAPI_Core_Interfaces_ICitaService_ObtenerTodasAsync
+  name: ObtenerTodasAsync
+  nameWithType: ICitaService.ObtenerTodasAsync
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerTodasAsync
+- uid: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto}}
+  commentId: T:System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto}}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<IEnumerable<CitaResponseDto>>
+  nameWithType: Task<IEnumerable<CitaResponseDto>>
+  fullName: System.Threading.Tasks.Task<System.Collections.Generic.IEnumerable<ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto>>
+  nameWithType.vb: Task(Of IEnumerable(Of CitaResponseDto))
+  fullName.vb: System.Threading.Tasks.Task(Of System.Collections.Generic.IEnumerable(Of ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto))
+  name.vb: Task(Of IEnumerable(Of CitaResponseDto))
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto
+    name: CitaResponseDto
+    href: ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto
+    name: CitaResponseDto
+    href: ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto.html
+  - name: )
+  - name: )
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerPorIdAsync*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerPorIdAsync
+  href: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.html#ClinicaSolid_WebAPI_Core_Interfaces_ICitaService_ObtenerPorIdAsync_System_Int32_
+  name: ObtenerPorIdAsync
+  nameWithType: ICitaService.ObtenerPorIdAsync
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ObtenerPorIdAsync
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto}
+  commentId: T:System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<CitaResponseDto>
+  nameWithType: Task<CitaResponseDto>
+  fullName: System.Threading.Tasks.Task<ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto>
+  nameWithType.vb: Task(Of CitaResponseDto)
+  fullName.vb: System.Threading.Tasks.Task(Of ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto)
+  name.vb: Task(Of CitaResponseDto)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto
+    name: CitaResponseDto
+    href: ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto
+    name: CitaResponseDto
+    href: ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto.html
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.GuardarAsync*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.GuardarAsync
+  href: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.html#ClinicaSolid_WebAPI_Core_Interfaces_ICitaService_GuardarAsync_ClinicaSolid_WebAPI_Core_Dtos_CrearCitaDto_
+  name: GuardarAsync
+  nameWithType: ICitaService.GuardarAsync
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.GuardarAsync
+- uid: ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto
+  commentId: T:ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto
+  parent: ClinicaSolid_WebAPI.Core.Dtos
+  href: ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto.html
+  name: CrearCitaDto
+  nameWithType: CrearCitaDto
+  fullName: ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto
+- uid: ClinicaSolid_WebAPI.Core.Dtos
+  commentId: N:ClinicaSolid_WebAPI.Core.Dtos
+  name: ClinicaSolid_WebAPI.Core.Dtos
+  nameWithType: ClinicaSolid_WebAPI.Core.Dtos
+  fullName: ClinicaSolid_WebAPI.Core.Dtos
+  spec.csharp:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Dtos
+    name: Dtos
+  spec.vb:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Dtos
+    name: Dtos
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ActualizarAsync*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ActualizarAsync
+  href: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.html#ClinicaSolid_WebAPI_Core_Interfaces_ICitaService_ActualizarAsync_System_Int32_ClinicaSolid_WebAPI_Core_Dtos_ActualizarCitaDto_
+  name: ActualizarAsync
+  nameWithType: ICitaService.ActualizarAsync
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.ActualizarAsync
+- uid: ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto
+  commentId: T:ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto
+  parent: ClinicaSolid_WebAPI.Core.Dtos
+  href: ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto.html
+  name: ActualizarCitaDto
+  nameWithType: ActualizarCitaDto
+  fullName: ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.CancelarAsync*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.CancelarAsync
+  href: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.html#ClinicaSolid_WebAPI_Core_Interfaces_ICitaService_CancelarAsync_System_Int32_
+  name: CancelarAsync
+  nameWithType: ICitaService.CancelarAsync
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.CancelarAsync
+- uid: System.Threading.Tasks.Task{System.Boolean}
+  commentId: T:System.Threading.Tasks.Task{System.Boolean}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<bool>
+  nameWithType: Task<bool>
+  fullName: System.Threading.Tasks.Task<bool>
+  nameWithType.vb: Task(Of Boolean)
+  fullName.vb: System.Threading.Tasks.Task(Of Boolean)
+  name.vb: Task(Of Boolean)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.EliminarAsync*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.EliminarAsync
+  href: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.html#ClinicaSolid_WebAPI_Core_Interfaces_ICitaService_EliminarAsync_System_Int32_
+  name: EliminarAsync
+  nameWithType: ICitaService.EliminarAsync
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.EliminarAsync

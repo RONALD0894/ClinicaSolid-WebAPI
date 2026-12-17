@@ -1,0 +1,293 @@
+### YamlMime:ManagedReference
+items:
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository
+  commentId: T:ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository
+  id: IPacienteRepository
+  parent: ClinicaSolid_WebAPI.Core.Interfaces
+  children:
+  - ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerPorIdAsync(System.Int32)
+  - ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerTodosAsync
+  langs:
+  - csharp
+  - vb
+  name: IPacienteRepository
+  nameWithType: IPacienteRepository
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository
+  type: Interface
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Interfaces/IPacienteRepository.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: IPacienteRepository
+    path: ClinicaSolid WebAPI/Core/Interfaces/IPacienteRepository.cs
+    startLine: 7
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Interfaces
+  syntax:
+    content: public interface IPacienteRepository
+    content.vb: Public Interface IPacienteRepository
+  derivedClasses:
+  - ClinicaSolid_WebAPI.Infraestructure.Repositorys.PacienteRepository
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerPorIdAsync(System.Int32)
+  commentId: M:ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerPorIdAsync(System.Int32)
+  id: ObtenerPorIdAsync(System.Int32)
+  parent: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository
+  langs:
+  - csharp
+  - vb
+  name: ObtenerPorIdAsync(int)
+  nameWithType: IPacienteRepository.ObtenerPorIdAsync(int)
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerPorIdAsync(int)
+  type: Method
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Interfaces/IPacienteRepository.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: ObtenerPorIdAsync
+    path: ClinicaSolid WebAPI/Core/Interfaces/IPacienteRepository.cs
+    startLine: 9
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Interfaces
+  syntax:
+    content: Task<Paciente?> ObtenerPorIdAsync(int id)
+    parameters:
+    - id: id
+      type: System.Int32
+    return:
+      type: System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Models.Paciente}
+    content.vb: Function ObtenerPorIdAsync(id As Integer) As Task(Of Paciente)
+  overload: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerPorIdAsync*
+  nameWithType.vb: IPacienteRepository.ObtenerPorIdAsync(Integer)
+  fullName.vb: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerPorIdAsync(Integer)
+  name.vb: ObtenerPorIdAsync(Integer)
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerTodosAsync
+  commentId: M:ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerTodosAsync
+  id: ObtenerTodosAsync
+  parent: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository
+  langs:
+  - csharp
+  - vb
+  name: ObtenerTodosAsync()
+  nameWithType: IPacienteRepository.ObtenerTodosAsync()
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerTodosAsync()
+  type: Method
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Interfaces/IPacienteRepository.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: ObtenerTodosAsync
+    path: ClinicaSolid WebAPI/Core/Interfaces/IPacienteRepository.cs
+    startLine: 10
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Interfaces
+  syntax:
+    content: Task<IEnumerable<Paciente>> ObtenerTodosAsync()
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{ClinicaSolid_WebAPI.Core.Models.Paciente}}
+    content.vb: Function ObtenerTodosAsync() As Task(Of IEnumerable(Of Paciente))
+  overload: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerTodosAsync*
+references:
+- uid: ClinicaSolid_WebAPI.Core.Interfaces
+  commentId: N:ClinicaSolid_WebAPI.Core.Interfaces
+  name: ClinicaSolid_WebAPI.Core.Interfaces
+  nameWithType: ClinicaSolid_WebAPI.Core.Interfaces
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces
+  spec.csharp:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces
+    name: Interfaces
+  spec.vb:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces
+    name: Interfaces
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerPorIdAsync*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerPorIdAsync
+  href: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.html#ClinicaSolid_WebAPI_Core_Interfaces_IPacienteRepository_ObtenerPorIdAsync_System_Int32_
+  name: ObtenerPorIdAsync
+  nameWithType: IPacienteRepository.ObtenerPorIdAsync
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerPorIdAsync
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Models.Paciente}
+  commentId: T:System.Threading.Tasks.Task{ClinicaSolid_WebAPI.Core.Models.Paciente}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<Paciente>
+  nameWithType: Task<Paciente>
+  fullName: System.Threading.Tasks.Task<ClinicaSolid_WebAPI.Core.Models.Paciente>
+  nameWithType.vb: Task(Of Paciente)
+  fullName.vb: System.Threading.Tasks.Task(Of ClinicaSolid_WebAPI.Core.Models.Paciente)
+  name.vb: Task(Of Paciente)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: ClinicaSolid_WebAPI.Core.Models.Paciente
+    name: Paciente
+    href: ClinicaSolid_WebAPI.Core.Models.Paciente.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ClinicaSolid_WebAPI.Core.Models.Paciente
+    name: Paciente
+    href: ClinicaSolid_WebAPI.Core.Models.Paciente.html
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerTodosAsync*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerTodosAsync
+  href: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.html#ClinicaSolid_WebAPI_Core_Interfaces_IPacienteRepository_ObtenerTodosAsync
+  name: ObtenerTodosAsync
+  nameWithType: IPacienteRepository.ObtenerTodosAsync
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.ObtenerTodosAsync
+- uid: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{ClinicaSolid_WebAPI.Core.Models.Paciente}}
+  commentId: T:System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{ClinicaSolid_WebAPI.Core.Models.Paciente}}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<IEnumerable<Paciente>>
+  nameWithType: Task<IEnumerable<Paciente>>
+  fullName: System.Threading.Tasks.Task<System.Collections.Generic.IEnumerable<ClinicaSolid_WebAPI.Core.Models.Paciente>>
+  nameWithType.vb: Task(Of IEnumerable(Of Paciente))
+  fullName.vb: System.Threading.Tasks.Task(Of System.Collections.Generic.IEnumerable(Of ClinicaSolid_WebAPI.Core.Models.Paciente))
+  name.vb: Task(Of IEnumerable(Of Paciente))
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: ClinicaSolid_WebAPI.Core.Models.Paciente
+    name: Paciente
+    href: ClinicaSolid_WebAPI.Core.Models.Paciente.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ClinicaSolid_WebAPI.Core.Models.Paciente
+    name: Paciente
+    href: ClinicaSolid_WebAPI.Core.Models.Paciente.html
+  - name: )
+  - name: )

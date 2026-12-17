@@ -1,0 +1,677 @@
+{
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
+  "source_base_path": "D:/Tecsup/Desarrollo Web Full Stack de C# + IA/03 -Modulo/05 Clase 5 - 16-11-2026/ClinicaWebAPI-SOLID/ClinicaSolid WebAPI",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Api.AuthController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Api.AuthController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Api.AuthController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Api.CitasController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Api.CitasController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Api.CitasController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Api.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Api.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Api",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Controllers.WeatherForecastController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Controllers.WeatherForecastController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Controllers.WeatherForecastController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Controllers.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Controllers.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Controllers",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.LoginDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.LoginDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Dtos.LoginDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.LoginResponseDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.LoginResponseDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Dtos.LoginResponseDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Dtos.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Dtos",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.ICitaRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.ICitaRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Interfaces.ICitaRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Interfaces.ICitaService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.IEspecialidadRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.IEspecialidadRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Interfaces.IEspecialidadRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.IMedicoRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.IMedicoRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Interfaces.IMedicoRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Interfaces.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Interfaces",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Models.Cita.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Models.Cita.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Models.Cita",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Models.Especialidad.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Models.Especialidad.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Models.Especialidad",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Models.Medico.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Models.Medico.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Models.Medico",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Models.Paciente.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Models.Paciente.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Models.Paciente",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Models.Sede.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Models.Sede.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Models.Sede",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Models.Usuario.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Models.Usuario.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Models.Usuario",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Models.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Models.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Models",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Services.CitaService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Services.CitaService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Services.CitaService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Services.UsuarioService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Services.UsuarioService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Services.UsuarioService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Core.Services.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Core.Services.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Core.Services",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Data.ApllicationDbContext.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Data.ApllicationDbContext.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Infraestructure.Data.ApllicationDbContext",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Data.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Data.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Infraestructure.Data",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.DependencyInjection.ServiceCollectionExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.DependencyInjection.ServiceCollectionExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Infraestructure.DependencyInjection.ServiceCollectionExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.DependencyInjection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.DependencyInjection.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Infraestructure.DependencyInjection",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Repositorys.CitaRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Repositorys.CitaRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Infraestructure.Repositorys.CitaRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Repositorys.EspecialidadRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Repositorys.EspecialidadRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Infraestructure.Repositorys.EspecialidadRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Repositorys.MedicoRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Repositorys.MedicoRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Infraestructure.Repositorys.MedicoRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Repositorys.PacienteRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Repositorys.PacienteRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Infraestructure.Repositorys.PacienteRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Repositorys.UsuarioRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Repositorys.UsuarioRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Infraestructure.Repositorys.UsuarioRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Repositorys.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.Infraestructure.Repositorys.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.Infraestructure.Repositorys",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.WeatherForecast.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.WeatherForecast.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI.WeatherForecast",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ClinicaSolid_WebAPI.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ClinicaSolid_WebAPI.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ClinicaSolid_WebAPI",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

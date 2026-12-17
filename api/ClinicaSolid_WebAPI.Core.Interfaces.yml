@@ -1,0 +1,95 @@
+### YamlMime:ManagedReference
+items:
+- uid: ClinicaSolid_WebAPI.Core.Interfaces
+  commentId: N:ClinicaSolid_WebAPI.Core.Interfaces
+  id: ClinicaSolid_WebAPI.Core.Interfaces
+  children:
+  - ClinicaSolid_WebAPI.Core.Interfaces.ICitaRepository
+  - ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+  - ClinicaSolid_WebAPI.Core.Interfaces.IEspecialidadRepository
+  - ClinicaSolid_WebAPI.Core.Interfaces.IMedicoRepository
+  - ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository
+  - ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioRepository
+  - ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService
+  langs:
+  - csharp
+  - vb
+  name: ClinicaSolid_WebAPI.Core.Interfaces
+  nameWithType: ClinicaSolid_WebAPI.Core.Interfaces
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces
+  type: Namespace
+  assemblies:
+  - ClinicaSolid WebAPI
+references:
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaRepository
+  commentId: T:ClinicaSolid_WebAPI.Core.Interfaces.ICitaRepository
+  parent: ClinicaSolid_WebAPI.Core.Interfaces
+  href: ClinicaSolid_WebAPI.Core.Interfaces.ICitaRepository.html
+  name: ICitaRepository
+  nameWithType: ICitaRepository
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaRepository
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+  commentId: T:ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+  parent: ClinicaSolid_WebAPI.Core.Interfaces
+  href: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService.html
+  name: ICitaService
+  nameWithType: ICitaService
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IEspecialidadRepository
+  commentId: T:ClinicaSolid_WebAPI.Core.Interfaces.IEspecialidadRepository
+  parent: ClinicaSolid_WebAPI.Core.Interfaces
+  href: ClinicaSolid_WebAPI.Core.Interfaces.IEspecialidadRepository.html
+  name: IEspecialidadRepository
+  nameWithType: IEspecialidadRepository
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IEspecialidadRepository
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IMedicoRepository
+  commentId: T:ClinicaSolid_WebAPI.Core.Interfaces.IMedicoRepository
+  parent: ClinicaSolid_WebAPI.Core.Interfaces
+  href: ClinicaSolid_WebAPI.Core.Interfaces.IMedicoRepository.html
+  name: IMedicoRepository
+  nameWithType: IMedicoRepository
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IMedicoRepository
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository
+  commentId: T:ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository
+  parent: ClinicaSolid_WebAPI.Core.Interfaces
+  href: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository.html
+  name: IPacienteRepository
+  nameWithType: IPacienteRepository
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioRepository
+  commentId: T:ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioRepository
+  parent: ClinicaSolid_WebAPI.Core.Interfaces
+  href: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioRepository.html
+  name: IUsuarioRepository
+  nameWithType: IUsuarioRepository
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioRepository
+- uid: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService
+  commentId: T:ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService
+  parent: ClinicaSolid_WebAPI.Core.Interfaces
+  href: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService.html
+  name: IUsuarioService
+  nameWithType: IUsuarioService
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService
+- uid: ClinicaSolid_WebAPI.Core.Interfaces
+  commentId: N:ClinicaSolid_WebAPI.Core.Interfaces
+  name: ClinicaSolid_WebAPI.Core.Interfaces
+  nameWithType: ClinicaSolid_WebAPI.Core.Interfaces
+  fullName: ClinicaSolid_WebAPI.Core.Interfaces
+  spec.csharp:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces
+    name: Interfaces
+  spec.vb:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces
+    name: Interfaces

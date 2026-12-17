@@ -1,0 +1,51 @@
+### YamlMime:ManagedReference
+items:
+- uid: ClinicaSolid_WebAPI.Infraestructure.Repositorys
+  commentId: N:ClinicaSolid_WebAPI.Infraestructure.Repositorys
+  id: ClinicaSolid_WebAPI.Infraestructure.Repositorys
+  children:
+  - ClinicaSolid_WebAPI.Infraestructure.Repositorys.CitaRepository
+  - ClinicaSolid_WebAPI.Infraestructure.Repositorys.EspecialidadRepository
+  - ClinicaSolid_WebAPI.Infraestructure.Repositorys.MedicoRepository
+  - ClinicaSolid_WebAPI.Infraestructure.Repositorys.PacienteRepository
+  - ClinicaSolid_WebAPI.Infraestructure.Repositorys.UsuarioRepository
+  langs:
+  - csharp
+  - vb
+  name: ClinicaSolid_WebAPI.Infraestructure.Repositorys
+  nameWithType: ClinicaSolid_WebAPI.Infraestructure.Repositorys
+  fullName: ClinicaSolid_WebAPI.Infraestructure.Repositorys
+  type: Namespace
+  assemblies:
+  - ClinicaSolid WebAPI
+references:
+- uid: ClinicaSolid_WebAPI.Infraestructure.Repositorys.CitaRepository
+  commentId: T:ClinicaSolid_WebAPI.Infraestructure.Repositorys.CitaRepository
+  href: ClinicaSolid_WebAPI.Infraestructure.Repositorys.CitaRepository.html
+  name: CitaRepository
+  nameWithType: CitaRepository
+  fullName: ClinicaSolid_WebAPI.Infraestructure.Repositorys.CitaRepository
+- uid: ClinicaSolid_WebAPI.Infraestructure.Repositorys.EspecialidadRepository
+  commentId: T:ClinicaSolid_WebAPI.Infraestructure.Repositorys.EspecialidadRepository
+  href: ClinicaSolid_WebAPI.Infraestructure.Repositorys.EspecialidadRepository.html
+  name: EspecialidadRepository
+  nameWithType: EspecialidadRepository
+  fullName: ClinicaSolid_WebAPI.Infraestructure.Repositorys.EspecialidadRepository
+- uid: ClinicaSolid_WebAPI.Infraestructure.Repositorys.MedicoRepository
+  commentId: T:ClinicaSolid_WebAPI.Infraestructure.Repositorys.MedicoRepository
+  href: ClinicaSolid_WebAPI.Infraestructure.Repositorys.MedicoRepository.html
+  name: MedicoRepository
+  nameWithType: MedicoRepository
+  fullName: ClinicaSolid_WebAPI.Infraestructure.Repositorys.MedicoRepository
+- uid: ClinicaSolid_WebAPI.Infraestructure.Repositorys.PacienteRepository
+  commentId: T:ClinicaSolid_WebAPI.Infraestructure.Repositorys.PacienteRepository
+  href: ClinicaSolid_WebAPI.Infraestructure.Repositorys.PacienteRepository.html
+  name: PacienteRepository
+  nameWithType: PacienteRepository
+  fullName: ClinicaSolid_WebAPI.Infraestructure.Repositorys.PacienteRepository
+- uid: ClinicaSolid_WebAPI.Infraestructure.Repositorys.UsuarioRepository
+  commentId: T:ClinicaSolid_WebAPI.Infraestructure.Repositorys.UsuarioRepository
+  href: ClinicaSolid_WebAPI.Infraestructure.Repositorys.UsuarioRepository.html
+  name: UsuarioRepository
+  nameWithType: UsuarioRepository
+  fullName: ClinicaSolid_WebAPI.Infraestructure.Repositorys.UsuarioRepository

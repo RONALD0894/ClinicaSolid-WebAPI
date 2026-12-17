@@ -1,0 +1,139 @@
+### YamlMime:TableOfContent
+items:
+- uid: ClinicaSolid_WebAPI
+  name: ClinicaSolid_WebAPI
+  type: Namespace
+  items:
+  - uid: ClinicaSolid_WebAPI.WeatherForecast
+    name: WeatherForecast
+    type: Class
+- uid: ClinicaSolid_WebAPI.Api
+  name: ClinicaSolid_WebAPI.Api
+  type: Namespace
+  items:
+  - uid: ClinicaSolid_WebAPI.Api.AuthController
+    name: AuthController
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Api.CitasController
+    name: CitasController
+    type: Class
+- uid: ClinicaSolid_WebAPI.Controllers
+  name: ClinicaSolid_WebAPI.Controllers
+  type: Namespace
+  items:
+  - uid: ClinicaSolid_WebAPI.Controllers.WeatherForecastController
+    name: WeatherForecastController
+    type: Class
+- uid: ClinicaSolid_WebAPI.Core.Dtos
+  name: ClinicaSolid_WebAPI.Core.Dtos
+  type: Namespace
+  items:
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.ActualizarCitaDto
+    name: ActualizarCitaDto
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.CitaResponseDto
+    name: CitaResponseDto
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.CrearCitaDto
+    name: CrearCitaDto
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.CrearUsuarioDto
+    name: CrearUsuarioDto
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.LoginDto
+    name: LoginDto
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Core.Dtos.LoginResponseDto
+    name: LoginResponseDto
+    type: Class
+- uid: ClinicaSolid_WebAPI.Core.Interfaces
+  name: ClinicaSolid_WebAPI.Core.Interfaces
+  type: Namespace
+  items:
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaRepository
+    name: ICitaRepository
+    type: Interface
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces.ICitaService
+    name: ICitaService
+    type: Interface
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces.IEspecialidadRepository
+    name: IEspecialidadRepository
+    type: Interface
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces.IMedicoRepository
+    name: IMedicoRepository
+    type: Interface
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces.IPacienteRepository
+    name: IPacienteRepository
+    type: Interface
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioRepository
+    name: IUsuarioRepository
+    type: Interface
+  - uid: ClinicaSolid_WebAPI.Core.Interfaces.IUsuarioService
+    name: IUsuarioService
+    type: Interface
+- uid: ClinicaSolid_WebAPI.Core.Models
+  name: ClinicaSolid_WebAPI.Core.Models
+  type: Namespace
+  items:
+  - uid: ClinicaSolid_WebAPI.Core.Models.Cita
+    name: Cita
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Core.Models.Especialidad
+    name: Especialidad
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Core.Models.Medico
+    name: Medico
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Core.Models.Paciente
+    name: Paciente
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Core.Models.Sede
+    name: Sede
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Core.Models.Usuario
+    name: Usuario
+    type: Class
+- uid: ClinicaSolid_WebAPI.Core.Services
+  name: ClinicaSolid_WebAPI.Core.Services
+  type: Namespace
+  items:
+  - uid: ClinicaSolid_WebAPI.Core.Services.CitaService
+    name: CitaService
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Core.Services.UsuarioService
+    name: UsuarioService
+    type: Class
+- uid: ClinicaSolid_WebAPI.Infraestructure.Data
+  name: ClinicaSolid_WebAPI.Infraestructure.Data
+  type: Namespace
+  items:
+  - uid: ClinicaSolid_WebAPI.Infraestructure.Data.ApllicationDbContext
+    name: ApllicationDbContext
+    type: Class
+- uid: ClinicaSolid_WebAPI.Infraestructure.DependencyInjection
+  name: ClinicaSolid_WebAPI.Infraestructure.DependencyInjection
+  type: Namespace
+  items:
+  - uid: ClinicaSolid_WebAPI.Infraestructure.DependencyInjection.ServiceCollectionExtensions
+    name: ServiceCollectionExtensions
+    type: Class
+- uid: ClinicaSolid_WebAPI.Infraestructure.Repositorys
+  name: ClinicaSolid_WebAPI.Infraestructure.Repositorys
+  type: Namespace
+  items:
+  - uid: ClinicaSolid_WebAPI.Infraestructure.Repositorys.CitaRepository
+    name: CitaRepository
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Infraestructure.Repositorys.EspecialidadRepository
+    name: EspecialidadRepository
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Infraestructure.Repositorys.MedicoRepository
+    name: MedicoRepository
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Infraestructure.Repositorys.PacienteRepository
+    name: PacienteRepository
+    type: Class
+  - uid: ClinicaSolid_WebAPI.Infraestructure.Repositorys.UsuarioRepository
+    name: UsuarioRepository
+    type: Class
+memberLayout: SamePage

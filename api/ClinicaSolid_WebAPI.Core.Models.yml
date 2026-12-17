@@ -1,0 +1,87 @@
+### YamlMime:ManagedReference
+items:
+- uid: ClinicaSolid_WebAPI.Core.Models
+  commentId: N:ClinicaSolid_WebAPI.Core.Models
+  id: ClinicaSolid_WebAPI.Core.Models
+  children:
+  - ClinicaSolid_WebAPI.Core.Models.Cita
+  - ClinicaSolid_WebAPI.Core.Models.Especialidad
+  - ClinicaSolid_WebAPI.Core.Models.Medico
+  - ClinicaSolid_WebAPI.Core.Models.Paciente
+  - ClinicaSolid_WebAPI.Core.Models.Sede
+  - ClinicaSolid_WebAPI.Core.Models.Usuario
+  langs:
+  - csharp
+  - vb
+  name: ClinicaSolid_WebAPI.Core.Models
+  nameWithType: ClinicaSolid_WebAPI.Core.Models
+  fullName: ClinicaSolid_WebAPI.Core.Models
+  type: Namespace
+  assemblies:
+  - ClinicaSolid WebAPI
+references:
+- uid: ClinicaSolid_WebAPI.Core.Models.Cita
+  commentId: T:ClinicaSolid_WebAPI.Core.Models.Cita
+  parent: ClinicaSolid_WebAPI.Core.Models
+  href: ClinicaSolid_WebAPI.Core.Models.Cita.html
+  name: Cita
+  nameWithType: Cita
+  fullName: ClinicaSolid_WebAPI.Core.Models.Cita
+- uid: ClinicaSolid_WebAPI.Core.Models.Especialidad
+  commentId: T:ClinicaSolid_WebAPI.Core.Models.Especialidad
+  parent: ClinicaSolid_WebAPI.Core.Models
+  href: ClinicaSolid_WebAPI.Core.Models.Especialidad.html
+  name: Especialidad
+  nameWithType: Especialidad
+  fullName: ClinicaSolid_WebAPI.Core.Models.Especialidad
+- uid: ClinicaSolid_WebAPI.Core.Models.Medico
+  commentId: T:ClinicaSolid_WebAPI.Core.Models.Medico
+  parent: ClinicaSolid_WebAPI.Core.Models
+  href: ClinicaSolid_WebAPI.Core.Models.Medico.html
+  name: Medico
+  nameWithType: Medico
+  fullName: ClinicaSolid_WebAPI.Core.Models.Medico
+- uid: ClinicaSolid_WebAPI.Core.Models.Paciente
+  commentId: T:ClinicaSolid_WebAPI.Core.Models.Paciente
+  parent: ClinicaSolid_WebAPI.Core.Models
+  href: ClinicaSolid_WebAPI.Core.Models.Paciente.html
+  name: Paciente
+  nameWithType: Paciente
+  fullName: ClinicaSolid_WebAPI.Core.Models.Paciente
+- uid: ClinicaSolid_WebAPI.Core.Models.Sede
+  commentId: T:ClinicaSolid_WebAPI.Core.Models.Sede
+  parent: ClinicaSolid_WebAPI.Core.Models
+  href: ClinicaSolid_WebAPI.Core.Models.Sede.html
+  name: Sede
+  nameWithType: Sede
+  fullName: ClinicaSolid_WebAPI.Core.Models.Sede
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario
+  commentId: T:ClinicaSolid_WebAPI.Core.Models.Usuario
+  parent: ClinicaSolid_WebAPI.Core.Models
+  href: ClinicaSolid_WebAPI.Core.Models.Usuario.html
+  name: Usuario
+  nameWithType: Usuario
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario
+- uid: ClinicaSolid_WebAPI.Core.Models
+  commentId: N:ClinicaSolid_WebAPI.Core.Models
+  name: ClinicaSolid_WebAPI.Core.Models
+  nameWithType: ClinicaSolid_WebAPI.Core.Models
+  fullName: ClinicaSolid_WebAPI.Core.Models
+  spec.csharp:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Models
+    name: Models
+  spec.vb:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Models
+    name: Models

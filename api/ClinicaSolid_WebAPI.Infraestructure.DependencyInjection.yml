@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: ClinicaSolid_WebAPI.Infraestructure.DependencyInjection
+  commentId: N:ClinicaSolid_WebAPI.Infraestructure.DependencyInjection
+  id: ClinicaSolid_WebAPI.Infraestructure.DependencyInjection
+  children:
+  - ClinicaSolid_WebAPI.Infraestructure.DependencyInjection.ServiceCollectionExtensions
+  langs:
+  - csharp
+  - vb
+  name: ClinicaSolid_WebAPI.Infraestructure.DependencyInjection
+  nameWithType: ClinicaSolid_WebAPI.Infraestructure.DependencyInjection
+  fullName: ClinicaSolid_WebAPI.Infraestructure.DependencyInjection
+  type: Namespace
+  assemblies:
+  - ClinicaSolid WebAPI
+references:
+- uid: ClinicaSolid_WebAPI.Infraestructure.DependencyInjection.ServiceCollectionExtensions
+  commentId: T:ClinicaSolid_WebAPI.Infraestructure.DependencyInjection.ServiceCollectionExtensions
+  href: ClinicaSolid_WebAPI.Infraestructure.DependencyInjection.ServiceCollectionExtensions.html
+  name: ServiceCollectionExtensions
+  nameWithType: ServiceCollectionExtensions
+  fullName: ClinicaSolid_WebAPI.Infraestructure.DependencyInjection.ServiceCollectionExtensions

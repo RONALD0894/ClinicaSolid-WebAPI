@@ -1,0 +1,30 @@
+### YamlMime:ManagedReference
+items:
+- uid: ClinicaSolid_WebAPI.Api
+  commentId: N:ClinicaSolid_WebAPI.Api
+  id: ClinicaSolid_WebAPI.Api
+  children:
+  - ClinicaSolid_WebAPI.Api.AuthController
+  - ClinicaSolid_WebAPI.Api.CitasController
+  langs:
+  - csharp
+  - vb
+  name: ClinicaSolid_WebAPI.Api
+  nameWithType: ClinicaSolid_WebAPI.Api
+  fullName: ClinicaSolid_WebAPI.Api
+  type: Namespace
+  assemblies:
+  - ClinicaSolid WebAPI
+references:
+- uid: ClinicaSolid_WebAPI.Api.AuthController
+  commentId: T:ClinicaSolid_WebAPI.Api.AuthController
+  href: ClinicaSolid_WebAPI.Api.AuthController.html
+  name: AuthController
+  nameWithType: AuthController
+  fullName: ClinicaSolid_WebAPI.Api.AuthController
+- uid: ClinicaSolid_WebAPI.Api.CitasController
+  commentId: T:ClinicaSolid_WebAPI.Api.CitasController
+  href: ClinicaSolid_WebAPI.Api.CitasController.html
+  name: CitasController
+  nameWithType: CitasController
+  fullName: ClinicaSolid_WebAPI.Api.CitasController

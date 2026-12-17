@@ -1,0 +1,47 @@
+### YamlMime:ManagedReference
+items:
+- uid: ClinicaSolid_WebAPI.Infraestructure.Data
+  commentId: N:ClinicaSolid_WebAPI.Infraestructure.Data
+  id: ClinicaSolid_WebAPI.Infraestructure.Data
+  children:
+  - ClinicaSolid_WebAPI.Infraestructure.Data.ApllicationDbContext
+  langs:
+  - csharp
+  - vb
+  name: ClinicaSolid_WebAPI.Infraestructure.Data
+  nameWithType: ClinicaSolid_WebAPI.Infraestructure.Data
+  fullName: ClinicaSolid_WebAPI.Infraestructure.Data
+  type: Namespace
+  assemblies:
+  - ClinicaSolid WebAPI
+references:
+- uid: ClinicaSolid_WebAPI.Infraestructure.Data.ApllicationDbContext
+  commentId: T:ClinicaSolid_WebAPI.Infraestructure.Data.ApllicationDbContext
+  parent: ClinicaSolid_WebAPI.Infraestructure.Data
+  href: ClinicaSolid_WebAPI.Infraestructure.Data.ApllicationDbContext.html
+  name: ApllicationDbContext
+  nameWithType: ApllicationDbContext
+  fullName: ClinicaSolid_WebAPI.Infraestructure.Data.ApllicationDbContext
+- uid: ClinicaSolid_WebAPI.Infraestructure.Data
+  commentId: N:ClinicaSolid_WebAPI.Infraestructure.Data
+  name: ClinicaSolid_WebAPI.Infraestructure.Data
+  nameWithType: ClinicaSolid_WebAPI.Infraestructure.Data
+  fullName: ClinicaSolid_WebAPI.Infraestructure.Data
+  spec.csharp:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Infraestructure
+    name: Infraestructure
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Infraestructure.Data
+    name: Data
+  spec.vb:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Infraestructure
+    name: Infraestructure
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Infraestructure.Data
+    name: Data

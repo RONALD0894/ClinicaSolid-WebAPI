@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: ClinicaSolid_WebAPI
+  commentId: N:ClinicaSolid_WebAPI
+  id: ClinicaSolid_WebAPI
+  children:
+  - ClinicaSolid_WebAPI.WeatherForecast
+  langs:
+  - csharp
+  - vb
+  name: ClinicaSolid_WebAPI
+  nameWithType: ClinicaSolid_WebAPI
+  fullName: ClinicaSolid_WebAPI
+  type: Namespace
+  assemblies:
+  - ClinicaSolid WebAPI
+references:
+- uid: ClinicaSolid_WebAPI.WeatherForecast
+  commentId: T:ClinicaSolid_WebAPI.WeatherForecast
+  href: ClinicaSolid_WebAPI.WeatherForecast.html
+  name: WeatherForecast
+  nameWithType: WeatherForecast
+  fullName: ClinicaSolid_WebAPI.WeatherForecast

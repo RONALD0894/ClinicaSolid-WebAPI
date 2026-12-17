@@ -1,0 +1,30 @@
+### YamlMime:ManagedReference
+items:
+- uid: ClinicaSolid_WebAPI.Core.Services
+  commentId: N:ClinicaSolid_WebAPI.Core.Services
+  id: ClinicaSolid_WebAPI.Core.Services
+  children:
+  - ClinicaSolid_WebAPI.Core.Services.CitaService
+  - ClinicaSolid_WebAPI.Core.Services.UsuarioService
+  langs:
+  - csharp
+  - vb
+  name: ClinicaSolid_WebAPI.Core.Services
+  nameWithType: ClinicaSolid_WebAPI.Core.Services
+  fullName: ClinicaSolid_WebAPI.Core.Services
+  type: Namespace
+  assemblies:
+  - ClinicaSolid WebAPI
+references:
+- uid: ClinicaSolid_WebAPI.Core.Services.CitaService
+  commentId: T:ClinicaSolid_WebAPI.Core.Services.CitaService
+  href: ClinicaSolid_WebAPI.Core.Services.CitaService.html
+  name: CitaService
+  nameWithType: CitaService
+  fullName: ClinicaSolid_WebAPI.Core.Services.CitaService
+- uid: ClinicaSolid_WebAPI.Core.Services.UsuarioService
+  commentId: T:ClinicaSolid_WebAPI.Core.Services.UsuarioService
+  href: ClinicaSolid_WebAPI.Core.Services.UsuarioService.html
+  name: UsuarioService
+  nameWithType: UsuarioService
+  fullName: ClinicaSolid_WebAPI.Core.Services.UsuarioService

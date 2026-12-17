@@ -1,0 +1,768 @@
+### YamlMime:ManagedReference
+items:
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario
+  commentId: T:ClinicaSolid_WebAPI.Core.Models.Usuario
+  id: Usuario
+  parent: ClinicaSolid_WebAPI.Core.Models
+  children:
+  - ClinicaSolid_WebAPI.Core.Models.Usuario.Apellido
+  - ClinicaSolid_WebAPI.Core.Models.Usuario.Direccion
+  - ClinicaSolid_WebAPI.Core.Models.Usuario.Documento
+  - ClinicaSolid_WebAPI.Core.Models.Usuario.Email
+  - ClinicaSolid_WebAPI.Core.Models.Usuario.FechaRegistro
+  - ClinicaSolid_WebAPI.Core.Models.Usuario.Nombre
+  - ClinicaSolid_WebAPI.Core.Models.Usuario.PasswordHash
+  - ClinicaSolid_WebAPI.Core.Models.Usuario.Rol
+  - ClinicaSolid_WebAPI.Core.Models.Usuario.Telefono
+  - ClinicaSolid_WebAPI.Core.Models.Usuario.TipoDocumento
+  - ClinicaSolid_WebAPI.Core.Models.Usuario.UsuarioId
+  langs:
+  - csharp
+  - vb
+  name: Usuario
+  nameWithType: Usuario
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario
+  type: Class
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: Usuario
+    path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+    startLine: 2
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Models
+  syntax:
+    content: public class Usuario
+    content.vb: Public Class Usuario
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.UsuarioId
+  commentId: P:ClinicaSolid_WebAPI.Core.Models.Usuario.UsuarioId
+  id: UsuarioId
+  parent: ClinicaSolid_WebAPI.Core.Models.Usuario
+  langs:
+  - csharp
+  - vb
+  name: UsuarioId
+  nameWithType: Usuario.UsuarioId
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.UsuarioId
+  type: Property
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: UsuarioId
+    path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+    startLine: 4
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Models
+  syntax:
+    content: public int UsuarioId { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property UsuarioId As Integer
+  overload: ClinicaSolid_WebAPI.Core.Models.Usuario.UsuarioId*
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Nombre
+  commentId: P:ClinicaSolid_WebAPI.Core.Models.Usuario.Nombre
+  id: Nombre
+  parent: ClinicaSolid_WebAPI.Core.Models.Usuario
+  langs:
+  - csharp
+  - vb
+  name: Nombre
+  nameWithType: Usuario.Nombre
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Nombre
+  type: Property
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: Nombre
+    path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+    startLine: 5
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Models
+  syntax:
+    content: public string Nombre { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Nombre As String
+  overload: ClinicaSolid_WebAPI.Core.Models.Usuario.Nombre*
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Apellido
+  commentId: P:ClinicaSolid_WebAPI.Core.Models.Usuario.Apellido
+  id: Apellido
+  parent: ClinicaSolid_WebAPI.Core.Models.Usuario
+  langs:
+  - csharp
+  - vb
+  name: Apellido
+  nameWithType: Usuario.Apellido
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Apellido
+  type: Property
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: Apellido
+    path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+    startLine: 6
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Models
+  syntax:
+    content: public string Apellido { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Apellido As String
+  overload: ClinicaSolid_WebAPI.Core.Models.Usuario.Apellido*
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Email
+  commentId: P:ClinicaSolid_WebAPI.Core.Models.Usuario.Email
+  id: Email
+  parent: ClinicaSolid_WebAPI.Core.Models.Usuario
+  langs:
+  - csharp
+  - vb
+  name: Email
+  nameWithType: Usuario.Email
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Email
+  type: Property
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: Email
+    path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+    startLine: 7
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Models
+  syntax:
+    content: public string Email { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Email As String
+  overload: ClinicaSolid_WebAPI.Core.Models.Usuario.Email*
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Telefono
+  commentId: P:ClinicaSolid_WebAPI.Core.Models.Usuario.Telefono
+  id: Telefono
+  parent: ClinicaSolid_WebAPI.Core.Models.Usuario
+  langs:
+  - csharp
+  - vb
+  name: Telefono
+  nameWithType: Usuario.Telefono
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Telefono
+  type: Property
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: Telefono
+    path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+    startLine: 8
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Models
+  syntax:
+    content: public string Telefono { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Telefono As String
+  overload: ClinicaSolid_WebAPI.Core.Models.Usuario.Telefono*
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Documento
+  commentId: P:ClinicaSolid_WebAPI.Core.Models.Usuario.Documento
+  id: Documento
+  parent: ClinicaSolid_WebAPI.Core.Models.Usuario
+  langs:
+  - csharp
+  - vb
+  name: Documento
+  nameWithType: Usuario.Documento
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Documento
+  type: Property
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: Documento
+    path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+    startLine: 9
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Models
+  syntax:
+    content: public string Documento { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Documento As String
+  overload: ClinicaSolid_WebAPI.Core.Models.Usuario.Documento*
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.TipoDocumento
+  commentId: P:ClinicaSolid_WebAPI.Core.Models.Usuario.TipoDocumento
+  id: TipoDocumento
+  parent: ClinicaSolid_WebAPI.Core.Models.Usuario
+  langs:
+  - csharp
+  - vb
+  name: TipoDocumento
+  nameWithType: Usuario.TipoDocumento
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.TipoDocumento
+  type: Property
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: TipoDocumento
+    path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+    startLine: 10
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Models
+  syntax:
+    content: public string TipoDocumento { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property TipoDocumento As String
+  overload: ClinicaSolid_WebAPI.Core.Models.Usuario.TipoDocumento*
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Direccion
+  commentId: P:ClinicaSolid_WebAPI.Core.Models.Usuario.Direccion
+  id: Direccion
+  parent: ClinicaSolid_WebAPI.Core.Models.Usuario
+  langs:
+  - csharp
+  - vb
+  name: Direccion
+  nameWithType: Usuario.Direccion
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Direccion
+  type: Property
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: Direccion
+    path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+    startLine: 11
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Models
+  syntax:
+    content: public string? Direccion { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Direccion As String
+  overload: ClinicaSolid_WebAPI.Core.Models.Usuario.Direccion*
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.FechaRegistro
+  commentId: P:ClinicaSolid_WebAPI.Core.Models.Usuario.FechaRegistro
+  id: FechaRegistro
+  parent: ClinicaSolid_WebAPI.Core.Models.Usuario
+  langs:
+  - csharp
+  - vb
+  name: FechaRegistro
+  nameWithType: Usuario.FechaRegistro
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.FechaRegistro
+  type: Property
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: FechaRegistro
+    path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+    startLine: 12
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Models
+  syntax:
+    content: public DateTime? FechaRegistro { get; set; }
+    parameters: []
+    return:
+      type: System.Nullable{System.DateTime}
+    content.vb: Public Property FechaRegistro As Date?
+  overload: ClinicaSolid_WebAPI.Core.Models.Usuario.FechaRegistro*
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.PasswordHash
+  commentId: P:ClinicaSolid_WebAPI.Core.Models.Usuario.PasswordHash
+  id: PasswordHash
+  parent: ClinicaSolid_WebAPI.Core.Models.Usuario
+  langs:
+  - csharp
+  - vb
+  name: PasswordHash
+  nameWithType: Usuario.PasswordHash
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.PasswordHash
+  type: Property
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: PasswordHash
+    path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+    startLine: 13
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Models
+  syntax:
+    content: public string PasswordHash { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property PasswordHash As String
+  overload: ClinicaSolid_WebAPI.Core.Models.Usuario.PasswordHash*
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Rol
+  commentId: P:ClinicaSolid_WebAPI.Core.Models.Usuario.Rol
+  id: Rol
+  parent: ClinicaSolid_WebAPI.Core.Models.Usuario
+  langs:
+  - csharp
+  - vb
+  name: Rol
+  nameWithType: Usuario.Rol
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Rol
+  type: Property
+  source:
+    remote:
+      path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+      branch: master
+      repo: https://github.com/RONALD0894/ClinicaSolid-WebAPI.git
+    id: Rol
+    path: ClinicaSolid WebAPI/Core/Models/Usuario.cs
+    startLine: 14
+  assemblies:
+  - ClinicaSolid WebAPI
+  namespace: ClinicaSolid_WebAPI.Core.Models
+  syntax:
+    content: public string Rol { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Rol As String
+  overload: ClinicaSolid_WebAPI.Core.Models.Usuario.Rol*
+references:
+- uid: ClinicaSolid_WebAPI.Core.Models
+  commentId: N:ClinicaSolid_WebAPI.Core.Models
+  name: ClinicaSolid_WebAPI.Core.Models
+  nameWithType: ClinicaSolid_WebAPI.Core.Models
+  fullName: ClinicaSolid_WebAPI.Core.Models
+  spec.csharp:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Models
+    name: Models
+  spec.vb:
+  - uid: ClinicaSolid_WebAPI
+    name: ClinicaSolid_WebAPI
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core
+    name: Core
+  - name: .
+  - uid: ClinicaSolid_WebAPI.Core.Models
+    name: Models
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.UsuarioId*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Models.Usuario.UsuarioId
+  href: ClinicaSolid_WebAPI.Core.Models.Usuario.html#ClinicaSolid_WebAPI_Core_Models_Usuario_UsuarioId
+  name: UsuarioId
+  nameWithType: Usuario.UsuarioId
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.UsuarioId
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Nombre*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Models.Usuario.Nombre
+  href: ClinicaSolid_WebAPI.Core.Models.Usuario.html#ClinicaSolid_WebAPI_Core_Models_Usuario_Nombre
+  name: Nombre
+  nameWithType: Usuario.Nombre
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Nombre
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Apellido*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Models.Usuario.Apellido
+  href: ClinicaSolid_WebAPI.Core.Models.Usuario.html#ClinicaSolid_WebAPI_Core_Models_Usuario_Apellido
+  name: Apellido
+  nameWithType: Usuario.Apellido
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Apellido
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Email*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Models.Usuario.Email
+  href: ClinicaSolid_WebAPI.Core.Models.Usuario.html#ClinicaSolid_WebAPI_Core_Models_Usuario_Email
+  name: Email
+  nameWithType: Usuario.Email
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Email
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Telefono*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Models.Usuario.Telefono
+  href: ClinicaSolid_WebAPI.Core.Models.Usuario.html#ClinicaSolid_WebAPI_Core_Models_Usuario_Telefono
+  name: Telefono
+  nameWithType: Usuario.Telefono
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Telefono
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Documento*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Models.Usuario.Documento
+  href: ClinicaSolid_WebAPI.Core.Models.Usuario.html#ClinicaSolid_WebAPI_Core_Models_Usuario_Documento
+  name: Documento
+  nameWithType: Usuario.Documento
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Documento
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.TipoDocumento*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Models.Usuario.TipoDocumento
+  href: ClinicaSolid_WebAPI.Core.Models.Usuario.html#ClinicaSolid_WebAPI_Core_Models_Usuario_TipoDocumento
+  name: TipoDocumento
+  nameWithType: Usuario.TipoDocumento
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.TipoDocumento
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Direccion*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Models.Usuario.Direccion
+  href: ClinicaSolid_WebAPI.Core.Models.Usuario.html#ClinicaSolid_WebAPI_Core_Models_Usuario_Direccion
+  name: Direccion
+  nameWithType: Usuario.Direccion
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Direccion
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.FechaRegistro*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Models.Usuario.FechaRegistro
+  href: ClinicaSolid_WebAPI.Core.Models.Usuario.html#ClinicaSolid_WebAPI_Core_Models_Usuario_FechaRegistro
+  name: FechaRegistro
+  nameWithType: Usuario.FechaRegistro
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.FechaRegistro
+- uid: System.Nullable{System.DateTime}
+  commentId: T:System.Nullable{System.DateTime}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.datetime
+  name: DateTime?
+  nameWithType: DateTime?
+  fullName: System.DateTime?
+  nameWithType.vb: Date?
+  fullName.vb: Date?
+  name.vb: Date?
+  spec.csharp:
+  - uid: System.DateTime
+    name: DateTime
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.datetime
+  - name: '?'
+  spec.vb:
+  - uid: System.DateTime
+    name: Date
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.datetime
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.PasswordHash*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Models.Usuario.PasswordHash
+  href: ClinicaSolid_WebAPI.Core.Models.Usuario.html#ClinicaSolid_WebAPI_Core_Models_Usuario_PasswordHash
+  name: PasswordHash
+  nameWithType: Usuario.PasswordHash
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.PasswordHash
+- uid: ClinicaSolid_WebAPI.Core.Models.Usuario.Rol*
+  commentId: Overload:ClinicaSolid_WebAPI.Core.Models.Usuario.Rol
+  href: ClinicaSolid_WebAPI.Core.Models.Usuario.html#ClinicaSolid_WebAPI_Core_Models_Usuario_Rol
+  name: Rol
+  nameWithType: Usuario.Rol
+  fullName: ClinicaSolid_WebAPI.Core.Models.Usuario.Rol
